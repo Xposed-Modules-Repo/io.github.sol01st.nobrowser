@@ -56,6 +56,10 @@
 - 模块框架：[libxposed/api](https://github.com/libxposed/api)
 - 界面组件：[compose-miuix-ui/miux](https://github.com/compose-miuix-ui/miux)
 
+## 源码与反馈
+
+[SoL01St/exlinkdev](https://github.com/SoL01St/exlinkdev)
+
 ## License
 
 MIT
