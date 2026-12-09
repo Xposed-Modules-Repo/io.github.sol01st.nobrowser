@@ -57,7 +57,7 @@
 
 ## 源码与反馈
 
-[SoL01St/exlinkdev](https://github.com/SoL01St/exlinkdev)
+项目地址：[SoL01St/exlinkdev](https://github.com/SoL01St/exlinkdev)
 
 规则仓库：[SoL01St/exlink-rules](https://github.com/SoL01St/exlink-rules)
 
